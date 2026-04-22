@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# Eclipse
+*.launch
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+
+# Fabric
+run/
+runs/
+
+# macOS
+*.DS_Store
+
+# Fabric Loom cache
+.fabric/
